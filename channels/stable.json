@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.37",
+  "version": "0.1.38",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -62,12 +62,6 @@
       "size": 5773760,
       "sha256": "31e50fe5ef5c711d94355f6f67599c74641a3f759b613fad2f4b38e5b7ad0dd5",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.25/goydasmp-menu-1.0.13.jar"
-    },
-    {
-      "name": "goydasmp-bar-fabric-0.1.6.jar",
-      "size": 627284,
-      "sha256": "c595ac8f829201751b8fb8cd72d45eaa4c6207e0010304ae6c4a8defd4a9788c",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.31/goydasmp-bar-fabric-0.1.6.jar"
     },
     {
       "name": "framework-fabric-1.21.11-0.13.11-signed.jar",
@@ -292,12 +286,6 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/cloth-config-21.11.153-fabric.jar"
     },
     {
-      "name": "CinematicInteraction-Fabric-1.21.11-0.18.3.jar",
-      "size": 1043100,
-      "sha256": "2eaa6bb4dedd620137f10ebbcbfe1a0b1afd0c629ba1b315abc5889c24084986",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/CinematicInteraction-Fabric-1.21.11-0.18.3.jar"
-    },
-    {
       "name": "goydasmp-rift-statue-1.4.0.jar",
       "size": 292475,
       "sha256": "b3eefda3a30583116565dfc6983ead9b0a708dbf2fd8adb13424ecb2bae578e5",
@@ -308,12 +296,6 @@
       "size": 397250,
       "sha256": "716a9b8e09d44a4e77a4010115dd86811e7c3854c4ad184ea6491045c99002c1",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/kaleidoscope_end-1.0.9-fabric+mc1.21.11-goyda.jar"
-    },
-    {
-      "name": "kaleidoscope_nether-1.1.6-fabric+mc1.21.11.jar",
-      "size": 1043297,
-      "sha256": "9a2ea99c638664ee13c224cafada6a613ad46a882060a2cd99aca6c3ec410278",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/kaleidoscope_nether-1.1.6-fabric+mc1.21.11.jar"
     },
     {
       "name": "BadOptimizations-2.4.1-1.21.11.jar",
@@ -440,6 +422,30 @@
       "size": 180107,
       "sha256": "04fe837be8f10bb5e6b999238594466c59bdb641a54512f19f1e67241d882ae3",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/appleskin-fabric-mc1.21.11-3.0.8.jar"
+    },
+    {
+      "name": "CinematicInteraction-Fabric-1.21.11-0.18.28.jar",
+      "size": 1195919,
+      "sha256": "97d0d621dcea844b2b71462bd5339c551b21a87b631d329cb33cf742448e877b",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/CinematicInteraction-Fabric-1.21.11-0.18.28.jar"
+    },
+    {
+      "name": "diorama-0.11.0+1.21.11.jar",
+      "size": 1637572,
+      "sha256": "cc3c41c40b4a05c4e4a680dcf15b21673a53abeca072d87c2d73ef299c0610ee",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/diorama-0.11.0+1.21.11.jar"
+    },
+    {
+      "name": "goydasmp-bar-fabric-0.1.8.jar",
+      "size": 628136,
+      "sha256": "6b6c13ec6c1a75d49df2579190ebcfe0738d4ae2d9691911f94810d2747dded5",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/goydasmp-bar-fabric-0.1.8.jar"
+    },
+    {
+      "name": "kaleidoscope_nether-1.1.6-fabric+mc1.21.11-goyda.jar",
+      "size": 1015369,
+      "sha256": "14f8d961ba7c8a57eb5223c6323da7867a7e8c66b2ec43adbdda0718289166d9",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/kaleidoscope_nether-1.1.6-fabric+mc1.21.11-goyda.jar"
     }
   ],
   "modrinthFiles": [
