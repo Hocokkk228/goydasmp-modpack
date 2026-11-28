@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.38",
+  "version": "0.1.39",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -344,18 +344,6 @@
       "size": 141221,
       "sha256": "5b8aabe85226601736c65210c50ea1f45ab72b5d50a18133348a1ce1e6ee80ef",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/particle_core-0.3.2+1.21.11.jar"
-    },
-    {
-      "name": "sodium-extra-fabric-0.9.4+mc1.21.11.jar",
-      "size": 471588,
-      "sha256": "ff6ef489193a960c1abf9ac28416f11277db5650a40493bf11d1ec7d96737f4d",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/sodium-extra-fabric-0.9.4+mc1.21.11.jar"
-    },
-    {
-      "name": "reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar",
-      "size": 258250,
-      "sha256": "ec0d7b10b5a4ec03b2d722c24c320166d6d20c31dff0d05525d2d11082ef10c7",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar"
     },
     {
       "name": "krypton-0.2.10.jar",
