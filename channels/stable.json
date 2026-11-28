@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.42",
+  "version": "0.1.43",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -418,10 +418,16 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.41/modmenu-17.0.1.jar"
     },
     {
-      "name": "HMI-5.1.1-1.21.11.jar",
-      "size": 860881,
-      "sha256": "dc90bce5ff8d4a9932ec2226d8d5a2644a190fbe6681b7a26bb1438679f3f9f8",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.42/HMI-5.1.1-1.21.11.jar"
+      "name": "punchy-3.2b-optimized-1.21.11.jar",
+      "size": 4465590,
+      "sha256": "ba6c8e56e06d63482e596ac89a2d0ab0bb27db72b243866351b644f89de8827b",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/punchy-3.2b-optimized-1.21.11.jar"
+    },
+    {
+      "name": "punchy-moves-1.0.9b-optimized-1.21.11.jar",
+      "size": 1867488,
+      "sha256": "ebada6c6922b79b001d944df6ce41193b34e05a07affe6569cd9294d9e8057e6",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/punchy-moves-1.0.9b-optimized-1.21.11.jar"
     }
   ],
   "modrinthFiles": [
