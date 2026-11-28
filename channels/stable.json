@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.36",
+  "version": "0.1.37",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -314,6 +314,132 @@
       "size": 1043297,
       "sha256": "9a2ea99c638664ee13c224cafada6a613ad46a882060a2cd99aca6c3ec410278",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/kaleidoscope_nether-1.1.6-fabric+mc1.21.11.jar"
+    },
+    {
+      "name": "BadOptimizations-2.4.1-1.21.11.jar",
+      "size": 269545,
+      "sha256": "91cec18c7d5b915e3d0700b65d93f246208ab835458ce06adb079bacb31306b5",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/BadOptimizations-2.4.1-1.21.11.jar"
+    },
+    {
+      "name": "modernfix-5.26.3-build.2.jar",
+      "size": 630900,
+      "sha256": "e0aaf2e8cd692bb730a95bf3c8edcd47e12ce289d601bf1b5b2780e451b208d4",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/modernfix-5.26.3-build.2.jar"
+    },
+    {
+      "name": "moreculling-fabric-1.21.11-1.6.2.jar",
+      "size": 340975,
+      "sha256": "45e5e32cd33d38662db9fe45d15dc777c1503ac186522c4397d98c54ed0dda43",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/moreculling-fabric-1.21.11-1.6.2.jar"
+    },
+    {
+      "name": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
+      "size": 219961,
+      "sha256": "42c6f5526acb29713969156018ab08ac921a0a0f37c2a79a39e3783792caa04f",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar"
+    },
+    {
+      "name": "exordium-fabric-2.1.1-mc1.21.11.jar",
+      "size": 1607496,
+      "sha256": "4d84324a7bc4c74f83164c7a49b6af39e5f41bc5d200844743643aa88cfeed1b",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/exordium-fabric-2.1.1-mc1.21.11.jar"
+    },
+    {
+      "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "size": 8142878,
+      "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar"
+    },
+    {
+      "name": "fzzy_config-0.7.7+1.21.11.jar",
+      "size": 2393199,
+      "sha256": "0bc70f87ac66b7577c73c0b08c23266c1f086f6e90e6b4e5930ddab1dbd74678",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fzzy_config-0.7.7+1.21.11.jar"
+    },
+    {
+      "name": "particle_core-0.3.2+1.21.11.jar",
+      "size": 141221,
+      "sha256": "5b8aabe85226601736c65210c50ea1f45ab72b5d50a18133348a1ce1e6ee80ef",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/particle_core-0.3.2+1.21.11.jar"
+    },
+    {
+      "name": "sodium-extra-fabric-0.9.4+mc1.21.11.jar",
+      "size": 471588,
+      "sha256": "ff6ef489193a960c1abf9ac28416f11277db5650a40493bf11d1ec7d96737f4d",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/sodium-extra-fabric-0.9.4+mc1.21.11.jar"
+    },
+    {
+      "name": "reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar",
+      "size": 258250,
+      "sha256": "ec0d7b10b5a4ec03b2d722c24c320166d6d20c31dff0d05525d2d11082ef10c7",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar"
+    },
+    {
+      "name": "krypton-0.2.10.jar",
+      "size": 270195,
+      "sha256": "94291d5690a0ced7fe7da7f380fdbdcbe03cdac8ad4227a037866ba7455eff8b",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/krypton-0.2.10.jar"
+    },
+    {
+      "name": "threadtweak-fabric-0.1.8+mc1.21.11.jar",
+      "size": 61576,
+      "sha256": "f2786ca8eada1b5dde877ea0bddcb11b1d3c7940272288b61768a1c9d7c15a18",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/threadtweak-fabric-0.1.8+mc1.21.11.jar"
+    },
+    {
+      "name": "fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
+      "size": 10203,
+      "sha256": "fa50694858ed20cb7bb910d581f1af689680c2ecef33e9dcf23740ab7d2b8a48",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar"
+    },
+    {
+      "name": "forcecloseloadingscreen-2.3.4.jar",
+      "size": 116793,
+      "sha256": "f80e4a00e891634370fed04019c35a001dde18fdb9504b05f99479e2fe710b7b",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/forcecloseloadingscreen-2.3.4.jar"
+    },
+    {
+      "name": "packetfixer-fabric-3.3.5-1.21.11.jar",
+      "size": 31237,
+      "sha256": "64d5128bd67522edfed81f316b3c8dd65c69081d0a9e4777142e145c42650516",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/packetfixer-fabric-3.3.5-1.21.11.jar"
+    },
+    {
+      "name": "zero-input-lag-1.21.11-1.0.0.jar",
+      "size": 19118,
+      "sha256": "89b5205502a8a562e3514792a94899e6c8dc4793fe29b775548b3355e2d84f4d",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/zero-input-lag-1.21.11-1.0.0.jar"
+    },
+    {
+      "name": "fast-warmup-fps-1.21.11-1.0.0.jar",
+      "size": 12113,
+      "sha256": "d53649002825f280ba92e235e8f77538f0ba8e2e7352a3524a3b8c24b8237337",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fast-warmup-fps-1.21.11-1.0.0.jar"
+    },
+    {
+      "name": "literec-1.1.0-mc1.21.11.jar",
+      "size": 235446,
+      "sha256": "a4ef55cf85606ad954dcd297fc32cc96b61408937104550fc92c1a913ec18990",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/literec-1.1.0-mc1.21.11.jar"
+    },
+    {
+      "name": "Ksyxis-1.4.6.jar",
+      "size": 23873,
+      "sha256": "e044b1b25227ceb49e3fa592543af602034a0a6a85b57edfeb41668f3bedf111",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/Ksyxis-1.4.6.jar"
+    },
+    {
+      "name": "debugify-1.21.11+1.2.jar",
+      "size": 379984,
+      "sha256": "26e77c5194fc99dda0870cb238b7d22b637fd5d5a0815c4b05381b2d3938239a",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/debugify-1.21.11+1.2.jar"
+    },
+    {
+      "name": "appleskin-fabric-mc1.21.11-3.0.8.jar",
+      "size": 180107,
+      "sha256": "04fe837be8f10bb5e6b999238594466c59bdb641a54512f19f1e67241d882ae3",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/appleskin-fabric-mc1.21.11-3.0.8.jar"
     }
   ],
   "modrinthFiles": [
