@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.44",
+  "version": "0.1.45",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -434,6 +434,12 @@
       "size": 1909150,
       "sha256": "fd2619eff5da6b9ba6304b8b72ac3fe132c30e0bd5d675e4581eda417a272f5d",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.44/sodium-fabric-0.8.14%2Bmc1.21.11.jar"
+    },
+    {
+      "name": "createtnt-1.21.11-fabric-2.2.0.jar",
+      "size": 303431,
+      "sha256": "3f00e29fdcda14d708f6ae763b965dec528dd487a130ae548bc2a4fcb7e6da64",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.45/createtnt-1.21.11-fabric-2.2.0.jar"
     }
   ],
   "modrinthFiles": [
