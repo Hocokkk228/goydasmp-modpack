@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.49",
+  "version": "0.1.50",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -419,9 +419,9 @@
     },
     {
       "name": "create-aeronautics-4in1-fabric-1.21.11-1.3.0.jar",
-      "size": 44032356,
-      "sha256": "5a45af7b7dc39a501af56f61f47b37db8ebc6c8a2c8da3d6b78f231b934378fe",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.49/create-aeronautics-4in1-fabric-1.21.11-1.3.0.jar"
+      "size": 44036701,
+      "sha256": "6d1a3938761e7459c32b86281b01eb0e926f9d75f348363f335987f7fa2a0ba1",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.50/create-aeronautics-4in1-fabric-1.21.11-1.3.0.jar"
     },
     {
       "name": "iris-fabric-1.10.8+mc1.21.11.jar",
