@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.50",
+  "version": "0.1.53",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -16,34 +16,22 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.3/fabric-api-0.141.6+1.21.11.jar"
     },
     {
-      "name": "goydasmp-weapons-1.0.0.jar",
-      "size": 2155379,
-      "sha256": "0e0fdaf03ca2d6587d706018f2f0d5915232b459a62e36115e39583fbb846b6c",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.4/goydasmp-weapons-1.0.0.jar"
-    },
-    {
-      "name": "goydagedonn-rift-1.3.0.jar",
-      "size": 24289003,
-      "sha256": "78db713f0d99399492b54a2618b90d3c775890043c328483da4f19cba83c1d8d",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.9/goydagedonn-rift-1.3.0.jar"
-    },
-    {
       "name": "CustomSkinLoader_Universal-15.1.jar",
       "size": 222917,
       "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.11/CustomSkinLoader_Universal-15.1.jar"
     },
     {
-      "name": "throwing-disc-1.1.2+mc1.21.11.jar",
-      "size": 147306,
-      "sha256": "bb25d5691e09c4a18d7b5b0953325792768f45827af00d63d101d3237a748372",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.12/throwing-disc-1.1.2%2Bmc1.21.11.jar"
+      "name": "throwing-disc-1.1.4+mc1.21.11.jar",
+      "size": 153063,
+      "sha256": "ac6c1356928d9d282829d0e44f44581ef8f662a60a124c0dbdf353c65c0db53d",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.53/throwing-disc-1.1.4%2Bmc1.21.11.jar"
     },
     {
-      "name": "goydasmp-tv-0.1.0.jar",
-      "size": 619335,
-      "sha256": "8b78f140e5301751d8326703d708f698f42e05a66efd48b38811148860a0139c",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.24/goydasmp-tv-0.1.0.jar"
+      "name": "goydasmp-tv-0.1.2.jar",
+      "size": 634784,
+      "sha256": "482acb0968c0bf9e3f82d160241773bf6e4584566f855fa9a50ba4f45a2b92ea",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.53/goydasmp-tv-0.1.2.jar"
     },
     {
       "name": "goydasmp-menu-1.0.13.jar",
@@ -76,30 +64,6 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/goydasmp-pc-1.0.0.jar"
     },
     {
-      "name": "ferritecore-8.2.0-fabric.jar",
-      "size": 80138,
-      "sha256": "f76bd760cbf48280cc7c43180f5089a46235fa24d934a8acf3da04a664c2c715",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/ferritecore-8.2.0-fabric.jar"
-    },
-    {
-      "name": "lithium-fabric-0.21.4+mc1.21.11.jar",
-      "size": 900462,
-      "sha256": "5135c41da5b43cbdcb29424bde65195143ac4084e23834c8eac065942201c78b",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/lithium-fabric-0.21.4+mc1.21.11.jar"
-    },
-    {
-      "name": "entityculling-fabric-1.12.2-mc1.21.11.jar",
-      "size": 1543912,
-      "sha256": "2e887c3fb41e57956b5bab2dbcb2bfac9b8c7e223a1814288e91cbe3ad7cb276",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/entityculling-fabric-1.12.2-mc1.21.11.jar"
-    },
-    {
-      "name": "ImmediatelyFast-Fabric-1.14.3+1.21.11.jar",
-      "size": 302709,
-      "sha256": "c6e939744ed80345a1a70c351c481b8832d33970d6574b8d444dfe750abc2a86",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/ImmediatelyFast-Fabric-1.14.3+1.21.11.jar"
-    },
-    {
       "name": "26.3-cushions-1.0.2.jar",
       "size": 217311,
       "sha256": "fa17c7e417371c643846acf21a3490990131207f53cc4e23b3999135ec0d60e6",
@@ -122,12 +86,6 @@
       "size": 808818,
       "sha256": "b2b1bbd747e73074bb22eb73e6718337fab8174b5046b262cdf1e85e6b750518",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/entity_texture_features-7.2.7-1.21.11-fabric.jar"
-    },
-    {
-      "name": "AnimatedTyping-1.21.11+1.0.0.jar",
-      "size": 27221,
-      "sha256": "160dc53d349753ac20cbee493b34853d506983dfd147cd880274308d6eb22b68",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/AnimatedTyping-1.21.11+1.0.0.jar"
     },
     {
       "name": "variants-cit-5.8.1+1.21.11.jar",
@@ -262,40 +220,10 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/cloth-config-21.11.153-fabric.jar"
     },
     {
-      "name": "goydasmp-rift-statue-1.4.0.jar",
-      "size": 292475,
-      "sha256": "b3eefda3a30583116565dfc6983ead9b0a708dbf2fd8adb13424ecb2bae578e5",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/goydasmp-rift-statue-1.4.0.jar"
-    },
-    {
       "name": "kaleidoscope_end-1.0.9-fabric+mc1.21.11-goyda.jar",
       "size": 397250,
       "sha256": "716a9b8e09d44a4e77a4010115dd86811e7c3854c4ad184ea6491045c99002c1",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/kaleidoscope_end-1.0.9-fabric+mc1.21.11-goyda.jar"
-    },
-    {
-      "name": "BadOptimizations-2.4.1-1.21.11.jar",
-      "size": 269545,
-      "sha256": "91cec18c7d5b915e3d0700b65d93f246208ab835458ce06adb079bacb31306b5",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/BadOptimizations-2.4.1-1.21.11.jar"
-    },
-    {
-      "name": "modernfix-5.26.3-build.2.jar",
-      "size": 630900,
-      "sha256": "e0aaf2e8cd692bb730a95bf3c8edcd47e12ce289d601bf1b5b2780e451b208d4",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/modernfix-5.26.3-build.2.jar"
-    },
-    {
-      "name": "moreculling-fabric-1.21.11-1.6.2.jar",
-      "size": 340975,
-      "sha256": "45e5e32cd33d38662db9fe45d15dc777c1503ac186522c4397d98c54ed0dda43",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/moreculling-fabric-1.21.11-1.6.2.jar"
-    },
-    {
-      "name": "dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar",
-      "size": 219961,
-      "sha256": "42c6f5526acb29713969156018ab08ac921a0a0f37c2a79a39e3783792caa04f",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/dynamic-fps-3.11.6+minecraft-1.21.11-fabric.jar"
     },
     {
       "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
@@ -310,52 +238,10 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fzzy_config-0.7.7+1.21.11.jar"
     },
     {
-      "name": "particle_core-0.3.2+1.21.11.jar",
-      "size": 141221,
-      "sha256": "5b8aabe85226601736c65210c50ea1f45ab72b5d50a18133348a1ce1e6ee80ef",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/particle_core-0.3.2+1.21.11.jar"
-    },
-    {
-      "name": "krypton-0.2.10.jar",
-      "size": 270195,
-      "sha256": "94291d5690a0ced7fe7da7f380fdbdcbe03cdac8ad4227a037866ba7455eff8b",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/krypton-0.2.10.jar"
-    },
-    {
-      "name": "threadtweak-fabric-0.1.8+mc1.21.11.jar",
-      "size": 61576,
-      "sha256": "f2786ca8eada1b5dde877ea0bddcb11b1d3c7940272288b61768a1c9d7c15a18",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/threadtweak-fabric-0.1.8+mc1.21.11.jar"
-    },
-    {
-      "name": "fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar",
-      "size": 10203,
-      "sha256": "fa50694858ed20cb7bb910d581f1af689680c2ecef33e9dcf23740ab7d2b8a48",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fast-ip-ping-v1.0.12-mc1.21.11-fabric.jar"
-    },
-    {
-      "name": "forcecloseloadingscreen-2.3.4.jar",
-      "size": 116793,
-      "sha256": "f80e4a00e891634370fed04019c35a001dde18fdb9504b05f99479e2fe710b7b",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/forcecloseloadingscreen-2.3.4.jar"
-    },
-    {
       "name": "packetfixer-fabric-3.3.5-1.21.11.jar",
       "size": 31237,
       "sha256": "64d5128bd67522edfed81f316b3c8dd65c69081d0a9e4777142e145c42650516",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/packetfixer-fabric-3.3.5-1.21.11.jar"
-    },
-    {
-      "name": "fast-warmup-fps-1.21.11-1.0.0.jar",
-      "size": 12113,
-      "sha256": "d53649002825f280ba92e235e8f77538f0ba8e2e7352a3524a3b8c24b8237337",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/fast-warmup-fps-1.21.11-1.0.0.jar"
-    },
-    {
-      "name": "Ksyxis-1.4.6.jar",
-      "size": 23873,
-      "sha256": "e044b1b25227ceb49e3fa592543af602034a0a6a85b57edfeb41668f3bedf111",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.37/Ksyxis-1.4.6.jar"
     },
     {
       "name": "debugify-1.21.11+1.2.jar",
@@ -394,34 +280,16 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/kaleidoscope_nether-1.1.6-fabric+mc1.21.11-goyda.jar"
     },
     {
-      "name": "spatial-gui-1.12.0-hotfix+1.21.11-fabric.jar",
-      "size": 772296,
-      "sha256": "27fb5d1e31b12ea9c4940c113044c5fb4d355fed902c226e30c4eea6720cdc5a",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.41/spatial-gui-1.12.0-hotfix+1.21.11-fabric.jar"
-    },
-    {
       "name": "modmenu-17.0.1.jar",
       "size": 960882,
       "sha256": "2eb2d6db9964fcf2e44e2be1e4d172b8c4e829e385c8f31636de94a1708c2076",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.41/modmenu-17.0.1.jar"
     },
     {
-      "name": "punchy-3.2b-optimized-1.21.11.jar",
-      "size": 4465590,
-      "sha256": "ba6c8e56e06d63482e596ac89a2d0ab0bb27db72b243866351b644f89de8827b",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/punchy-3.2b-optimized-1.21.11.jar"
-    },
-    {
-      "name": "punchy-moves-1.0.9b-optimized-1.21.11.jar",
-      "size": 1867488,
-      "sha256": "ebada6c6922b79b001d944df6ce41193b34e05a07affe6569cd9294d9e8057e6",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.33/punchy-moves-1.0.9b-optimized-1.21.11.jar"
-    },
-    {
       "name": "create-aeronautics-4in1-fabric-1.21.11-1.3.0.jar",
-      "size": 44036701,
-      "sha256": "6d1a3938761e7459c32b86281b01eb0e926f9d75f348363f335987f7fa2a0ba1",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.50/create-aeronautics-4in1-fabric-1.21.11-1.3.0.jar"
+      "size": 44031585,
+      "sha256": "499001b243482139242b3a7e9aae5e422ebe89a5e6ba1ea10a4605a9e5747a98",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.52/create-aeronautics-4in1-fabric-1.21.11-1.3.0.jar"
     },
     {
       "name": "iris-fabric-1.10.8+mc1.21.11.jar",
@@ -458,6 +326,12 @@
       "size": 1652380,
       "sha256": "c1dee0ff80292a470940202d84bd42bd0245702b2bd4c4b91ea3ecd7f3fe9869",
       "url": "https://mediafilez.forgecdn.net/files/9605/179/Copycats-CreateFly-1.21.11-v1.18-updated.jar"
+    },
+    {
+      "name": "goydasmp-rift-statue-1.4.0.jar",
+      "size": 292475,
+      "sha256": "b3eefda3a30583116565dfc6983ead9b0a708dbf2fd8adb13424ecb2bae578e5",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/goydasmp-rift-statue-1.4.0.jar"
     }
   ],
   "modrinthFiles": [
