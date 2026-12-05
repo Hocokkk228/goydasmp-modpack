@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.54",
+  "version": "0.1.58",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -38,24 +38,6 @@
       "size": 5773760,
       "sha256": "31e50fe5ef5c711d94355f6f67599c74641a3f759b613fad2f4b38e5b7ad0dd5",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.25/goydasmp-menu-1.0.13.jar"
-    },
-    {
-      "name": "framework-fabric-1.21.11-0.13.11-signed.jar",
-      "size": 1715042,
-      "sha256": "c21792b68ef9692f4b71107f50bd9d2a619ca2306b36de151a75814ea38bbedf",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.29/framework-fabric-1.21.11-0.13.11-signed.jar"
-    },
-    {
-      "name": "handson-furniture-fabric-1.21.11-1.2.1-goyda.1.jar",
-      "size": 425652,
-      "sha256": "cb32b49d1a0fa18eaf3c7da2d6a76fb493c2d2d7f60c7a66e34187a721018408",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.29/handson-furniture-fabric-1.21.11-1.2.1-goyda.1.jar"
-    },
-    {
-      "name": "refurbished_furniture-fabric-1.21.11-1.0.23.jar",
-      "size": 7129857,
-      "sha256": "973bd0e26affa9b841afcb7da9ee4183ab3088766852cf8fa646f825c495e09b",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.29/refurbished_furniture-fabric-1.21.11-1.0.23.jar"
     },
     {
       "name": "goydasmp-pc-1.0.0.jar",
@@ -136,12 +118,6 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/cookingforblockheads-fabric-1.21.11-21.11.6.jar"
     },
     {
-      "name": "diegesis-fabric-1.21.11-1.0.0-beta.19.3.jar",
-      "size": 1176117,
-      "sha256": "ccfec5c09dce6f13ece237acb7c256ea5adc1c74f856ed08d3a4803336cab991",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/diegesis-fabric-1.21.11-1.0.0-beta.19.3.jar"
-    },
-    {
       "name": "display-delight-1.8.0-mc1.21.11.jar",
       "size": 1073971,
       "sha256": "bdada08aebb88f0a37aab6e91fdc437bc3b7d8d057c3eefcf315dc8f128dc9b8",
@@ -158,12 +134,6 @@
       "size": 598009,
       "sha256": "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1",
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
-    },
-    {
-      "name": "handson_delight-fabric-1.21.11-1.6.4.jar",
-      "size": 1936766,
-      "sha256": "06b8b6908ab7335692f3181fc57d396624e28ed1abb9a46813ba20e8d6ee7b15",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.34/handson_delight-fabric-1.21.11-1.6.4.jar"
     },
     {
       "name": "jei-1.21.11-fabric-27.55.0.122.jar",
@@ -256,12 +226,6 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/diorama-0.11.0+1.21.11.jar"
     },
     {
-      "name": "goydasmp-bar-fabric-0.1.8.jar",
-      "size": 628136,
-      "sha256": "6b6c13ec6c1a75d49df2579190ebcfe0738d4ae2d9691911f94810d2747dded5",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.38/goydasmp-bar-fabric-0.1.8.jar"
-    },
-    {
       "name": "kaleidoscope_nether-1.1.6-fabric+mc1.21.11-goyda.jar",
       "size": 1015369,
       "sha256": "14f8d961ba7c8a57eb5223c6323da7867a7e8c66b2ec43adbdda0718289166d9",
@@ -298,10 +262,34 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.48/goydasmp-boombox-1.0.0.jar"
     },
     {
-      "name": "goydasmp-rift-statue-1.4.0.jar",
-      "size": 292475,
-      "sha256": "b3eefda3a30583116565dfc6983ead9b0a708dbf2fd8adb13424ecb2bae578e5",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.36/goydasmp-rift-statue-1.4.0.jar"
+      "name": "goydasmp-bar-fabric-0.1.9.jar",
+      "size": 628514,
+      "sha256": "b3db0d1394f1cda06a593e65ac4975701bbf933cf4967daf6875152637f1151a",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.58/goydasmp-bar-fabric-0.1.9.jar"
+    },
+    {
+      "name": "spatial-gui-1.12.0-hotfix+1.21.11-fabric.jar",
+      "size": 772296,
+      "sha256": "27fb5d1e31b12ea9c4940c113044c5fb4d355fed902c226e30c4eea6720cdc5a",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.41/spatial-gui-1.12.0-hotfix%2B1.21.11-fabric.jar"
+    },
+    {
+      "name": "goydasmp-kitchen-extras-0.2.2.jar",
+      "size": 100318,
+      "sha256": "210fd893ada95d2445910d89540facbbd53a4d345e01027800f7be3193a06ae6",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.58/goydasmp-kitchen-extras-0.2.2.jar"
+    },
+    {
+      "name": "handson-furniture-fabric-1.21.11-1.2.1-goyda.3.jar",
+      "size": 12363,
+      "sha256": "a034950f86adfa81e82a93470f934af806d1d7b69c4373f235a61b831742fda7",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.58/handson-furniture-fabric-1.21.11-1.2.1-goyda.3.jar"
+    },
+    {
+      "name": "goydasmp-petryk-0.1.1.jar",
+      "size": 8521740,
+      "sha256": "5ce3f29e8b8193350cc7fd2a7e145310aaca2f578ccc410fec01f0a0bc26ddfe",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.1.58/goydasmp-petryk-0.1.1.jar"
     }
   ],
   "modrinthFiles": [
@@ -310,6 +298,24 @@
       "size": 152312971,
       "sha256": "7ca867ccfa7848e95d05f1be796c338b408e1b382a24a1c3a1c9b3219b4f538c",
       "url": "https://cdn.modrinth.com/data/4997XcoK/versions/opOgOBSq/watermedia_binaries-3.0.2.jar"
+    },
+    {
+      "name": "ferritecore-8.2.0-fabric.jar",
+      "size": 80138,
+      "sha256": "f76bd760cbf48280cc7c43180f5089a46235fa24d934a8acf3da04a664c2c715",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar"
+    },
+    {
+      "name": "ImmediatelyFast-Fabric-1.14.3+1.21.11.jar",
+      "size": 302709,
+      "sha256": "c6e939744ed80345a1a70c351c481b8832d33970d6574b8d444dfe750abc2a86",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/4EwhsTu7/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar"
+    },
+    {
+      "name": "entityculling-fabric-1.12.2-mc1.21.11.jar",
+      "size": 1543912,
+      "sha256": "2e887c3fb41e57956b5bab2dbcb2bfac9b8c7e223a1814288e91cbe3ad7cb276",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/bTu42fvx/entityculling-fabric-1.12.2-mc1.21.11.jar"
     }
   ]
 }
