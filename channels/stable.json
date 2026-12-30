@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.2.11",
+  "version": "0.2.12",
   "minecraft": "1.21.11",
   "files": [
     {
@@ -358,10 +358,10 @@
       "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.2.11/goydasmp-winter-spawn-2.4.2.jar"
     },
     {
-      "name": "venom-motion-preview-0.6.10.jar",
-      "size": 56287401,
-      "sha256": "8944f5f98f9050f3ccd0f8a1d87bc031f786d0c3668451e3b87e745eb04c248a",
-      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.2.11/venom-motion-preview-0.6.10.jar"
+      "name": "venom-motion-preview-0.7.0.jar",
+      "size": 56333730,
+      "sha256": "6fe38adb754d285242642e1960c2e0aea97bb0041548fbf04b4c25778b9a2395",
+      "url": "https://github.com/Hocokkk228/goydasmp-modpack/releases/download/v0.2.12/venom-motion-preview-0.7.0.jar"
     }
   ],
   "modrinthFiles": [
